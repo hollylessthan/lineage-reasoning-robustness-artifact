@@ -2,7 +2,7 @@
 
 Reproduction artifact for **Missing Lineage Edges in Analytics DAGs: Severity, Path Redundancy, and Betweenness**, prepared for IEEE ICSC 2027. This repository provides structural lineage analysis, exact severity validation, frozen evidence, and a command that regenerates and checks the reported results. It uses no LLM calls, paid API, or database credentials.
 
-The validated reproduction artifact is published as [artifact-v1.0](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and archived on Zenodo with DOI [10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405). The released commit passed all 43 unit tests and full paper reproduction in GitHub CI. This release makes the research artifact available; it does not imply paper acceptance or a production deployment.
+`artifact-v1.1` adds the camera-ready checks for depth sensitivity, the Workday graphs, and the verification audit with uniform cutoff ties. The baseline remains available as [artifact-v1.0](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and is archived on Zenodo at [10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405).
 
 ## Reproduce the paper
 
@@ -60,7 +60,7 @@ NetworkX can print two UserWarnings about graph hashes changing in version 3.5: 
 
 ## Permanent archive
 
-The released `artifact-v1.0` snapshot is archived at [https://doi.org/10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405). This version-specific DOI identifies the baseline code and frozen evidence. The camera-ready checks are documented above. The corresponding [GitHub release](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) provides the same tagged source snapshot. Cite the DOI for reproducibility and use the repository for browsing and subsequent development. Documentation updates on `main` do not change the released snapshot.
+Use the `artifact-v1.1` snapshot to reproduce the camera-ready results, including the expanded depth analysis, Workday sensitivities, and audit with uniform cutoff ties. The baseline `artifact-v1.0` snapshot is preserved in its [GitHub release](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and in the [Zenodo archive](https://doi.org/10.5281/zenodo.23131405). The existing DOI identifies that baseline snapshot.
 
 ## Contents and scope
 
