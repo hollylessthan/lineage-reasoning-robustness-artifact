@@ -10,4 +10,6 @@ The artifact PR has been reviewed and merged. The released commit, `2f1bf7b78693
 
 The camera-ready branch passed the [full GitHub Actions reproduction](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/actions/runs/48405400624), including DW-Bench and the seven frozen output comparisons. The updated `local-reproduction.json` records a full local run on the same analysis code, including `camera_ready_checks.json`.
 
+The released commit, `c00046129562a76a362b5916defd4fdea5029e42`, is published as [`artifact-v1.1`](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.1) and archived at [10.5281/zenodo.25024902](https://doi.org/10.5281/zenodo.25024902). Later documentation updates on `main` do not alter that released commit or archive.
+
 `EXPORT_MANIFEST.json` lists SHA-256 hashes for the tracked export files, excluding the manifest itself. Regenerate it after any change to the files included in a release snapshot.

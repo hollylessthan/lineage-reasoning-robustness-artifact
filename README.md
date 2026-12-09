@@ -2,7 +2,7 @@
 
 Reproduction artifact for **Missing Lineage Edges in Analytics DAGs: Severity, Path Redundancy, and Betweenness**, prepared for IEEE ICSC 2027. This repository provides structural lineage analysis, exact severity validation, frozen evidence, and a command that regenerates and checks the reported results. It uses no LLM calls, paid API, or database credentials.
 
-`artifact-v1.1` adds the camera-ready checks for depth sensitivity, the Workday graphs, and the verification audit with uniform cutoff ties. The baseline remains available as [artifact-v1.0](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and is archived on Zenodo at [10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405).
+[artifact-v1.1](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.1) adds the camera-ready checks for depth sensitivity, the Workday graphs, and the verification audit with uniform cutoff ties. Cite this version using its Zenodo DOI [10.5281/zenodo.25024902](https://doi.org/10.5281/zenodo.25024902). The baseline remains available as [artifact-v1.0](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and is archived on Zenodo at [10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405).
 
 ## Reproduce the paper
 
