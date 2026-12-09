@@ -15,6 +15,7 @@ from lineage_robustness.spider_replication import run_corpus as run_spider
 from lineage_robustness.verification_priority import run_corpus as run_priority, spearman
 from lineage_robustness.phase0c import run_paths as run_oracle
 from lineage_robustness.dwbench import compare_lineage_gold, load_pyg_graph
+from camera_ready_analysis import camera_ready_checks
 from check_dwbench_parity import load_gold
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -129,6 +130,11 @@ def main():
     checks = manuscript_checks(summary, analysis, priority)
     (args.output / "manuscript_checks.json").write_text(json.dumps(checks, indent=2, sort_keys=True) + "\n")
     verify("manuscript_checks.json", checks)
+    camera_ready = camera_ready_checks(args.spider_root, summary)
+    (args.output / "camera_ready_checks.json").write_text(
+        json.dumps(camera_ready, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+    )
+    verify("camera_ready_checks.json", camera_ready)
     if not args.skip_dwbench:
         metadata = args.output / "dwbench_asset_revision.json"
         subprocess.run([sys.executable, str(ROOT / "scripts/fetch_dwbench_assets.py"),

@@ -3,6 +3,7 @@
   "dwbench_release": "v1.0.0",
   "dwbench_release_sha256": "94a4057581467745abba3953add69bd6cc4e9e984b05e7894e9f2238ff9674f9",
   "expected_sha256": {
+    "expected/camera_ready_checks.json": "74bea63de8849620d62b01eeeec5266417c6e3a12f84e5e70656f5598794b1d1",
     "expected/dwbench_pristine_parity.json": "8d26686a7845b70cf4206778d295ffb7b6310c6224f3ebad481867178a18af9b",
     "expected/manuscript_checks.json": "3f33ac1b7b081dc54f768f159f07fc9f1b16a0c67360b7208a7e45a203865566",
     "expected/paper_spider_summary.json": "cb95af27aa540c4ce59898cd7c8f525383163a624dc4468cbcb317fdb8f116c6",
@@ -11,6 +12,10 @@
     "expected/verification_priority.json": "519e5a353e5c26f1c86d7e2559ccc1d3d030d03861432ea26ec7ef7039869039"
   },
   "frozen_sources": {
+    "camera_ready_checks": {
+      "description": "Computed from the pinned Spider revision and verified per-edge summary using exact rational betweenness and uniform cutoff ties.",
+      "baseline_artifact": "artifact-v1.0"
+    },
     "dwbench_oracle": {
       "artifact_zip_sha256": "eaee8c8f6b26da6f8714283ace6e4b62c9b133b425c43431a39e3f6542a08c1a",
       "commit": "3da2573aab0e5ecb7bb2e561012615b7a546a3d7",
