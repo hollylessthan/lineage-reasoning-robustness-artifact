@@ -1,0 +1,378 @@
+{
+  "multiplicity_above_5pct": {
+    "rho_l": {
+      "n": 6,
+      "rho": 0.7714285714285715
+    },
+    "rho_s": {
+      "n": 6,
+      "rho": 0.7714285714285715
+    }
+  },
+  "projects": [
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 50.0,
+      "depth": 2,
+      "edges": 5,
+      "exact_coverage": 50.0,
+      "m": 0.0,
+      "project": "airbnb001",
+      "rho_l": 1.0,
+      "rho_s": 1.0
+    },
+    {
+      "depth": 1,
+      "edges": 1,
+      "m": 0.0,
+      "project": "airport001",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 22.22222222222222,
+      "depth": 2,
+      "edges": 13,
+      "exact_coverage": 22.22222222222222,
+      "m": 0.0,
+      "project": "analytics_engineering001",
+      "rho_l": 1.0,
+      "rho_s": 1.0
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 75.0,
+      "depth": 2,
+      "edges": 13,
+      "exact_coverage": 75.0,
+      "m": 0.0,
+      "project": "apple_store001",
+      "rho_l": 1.0,
+      "rho_s": 1.0
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 36.08247422680412,
+      "depth": 4,
+      "edges": 19,
+      "exact_coverage": 36.08247422680412,
+      "m": 0.18181818181818182,
+      "project": "asana001",
+      "rho_l": 0.9279623478954425,
+      "rho_s": 0.9572312307707663
+    },
+    {
+      "depth": 2,
+      "edges": 4,
+      "m": 0.0,
+      "project": "asset001",
+      "rho_l": 1.0,
+      "rho_s": 1.0
+    },
+    {
+      "depth": 1,
+      "edges": 6,
+      "m": 0.0,
+      "project": "chinook001",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "depth": 1,
+      "edges": 13,
+      "m": 0.0,
+      "project": "danish_democracy_data001",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 50.0,
+      "depth": 2,
+      "edges": 5,
+      "exact_coverage": 50.0,
+      "m": 0.0,
+      "project": "intercom001",
+      "rho_l": 0.9999999999999998,
+      "rho_s": 0.9999999999999998
+    },
+    {
+      "audit_gap_pp": 4.773869346733668,
+      "betweenness_coverage": 44.472361809045225,
+      "depth": 7,
+      "edges": 23,
+      "exact_coverage": 49.246231155778894,
+      "m": 0.358695652173913,
+      "project": "jira001",
+      "rho_l": 0.6689324742237268,
+      "rho_s": 0.711626726413838
+    },
+    {
+      "audit_gap_pp": 2.586206896551724,
+      "betweenness_coverage": 35.3448275862069,
+      "depth": 4,
+      "edges": 15,
+      "exact_coverage": 37.93103448275862,
+      "m": 0.10526315789473684,
+      "project": "lever001",
+      "rho_l": 0.859375,
+      "rho_s": 0.8685661764705882
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 31.666666666666664,
+      "depth": 3,
+      "edges": 20,
+      "exact_coverage": 31.666666666666664,
+      "m": 0.015873015873015872,
+      "project": "marketo001",
+      "rho_l": 0.9964836773318304,
+      "rho_s": 0.9964836773318304
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 25.0,
+      "depth": 2,
+      "edges": 5,
+      "exact_coverage": 25.0,
+      "m": 0.0,
+      "project": "maturity001",
+      "rho_l": 0.9999999999999998,
+      "rho_s": 0.9999999999999998
+    },
+    {
+      "depth": 3,
+      "edges": 4,
+      "m": 0.3333333333333333,
+      "project": "mrr001",
+      "rho_l": 0.6324555320336759,
+      "rho_s": 0.8333333333333335
+    },
+    {
+      "depth": 2,
+      "edges": 2,
+      "m": 0.0,
+      "project": "mrr002",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 50.0,
+      "depth": 2,
+      "edges": 8,
+      "exact_coverage": 50.0,
+      "m": 0.08333333333333333,
+      "project": "qualtrics001",
+      "rho_l": 0.9597148699373932,
+      "rho_s": 0.9597148699373932
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 50.0,
+      "depth": 3,
+      "edges": 5,
+      "exact_coverage": 50.0,
+      "m": 0.0,
+      "project": "recharge002",
+      "rho_l": 1.0000000000000002,
+      "rho_s": 1.0000000000000002
+    },
+    {
+      "depth": 2,
+      "edges": 4,
+      "m": 0.0,
+      "project": "salesforce001",
+      "rho_l": 1.0000000000000002,
+      "rho_s": 1.0000000000000002
+    },
+    {
+      "depth": 1,
+      "edges": 2,
+      "m": 0.0,
+      "project": "sap001",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "depth": 1,
+      "edges": 4,
+      "m": 0.0,
+      "project": "scd001",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 50.0,
+      "depth": 2,
+      "edges": 7,
+      "exact_coverage": 50.0,
+      "m": 0.0,
+      "project": "superstore001",
+      "rho_l": 1.0,
+      "rho_s": 1.0
+    },
+    {
+      "audit_gap_pp": 3.10077519379845,
+      "betweenness_coverage": 68.4108527131783,
+      "depth": 6,
+      "edges": 143,
+      "exact_coverage": 71.51162790697676,
+      "m": 0.292817679558011,
+      "project": "synthea001",
+      "rho_l": 0.7487092919451319,
+      "rho_s": 0.7874034095300882
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 50.0,
+      "depth": 2,
+      "edges": 25,
+      "exact_coverage": 50.0,
+      "m": 0.0967741935483871,
+      "project": "tickit002",
+      "rho_l": 0.8843829285656452,
+      "rho_s": 0.9286324163927998
+    },
+    {
+      "depth": 2,
+      "edges": 4,
+      "m": 0.0,
+      "project": "tpch001",
+      "rho_l": 1.0,
+      "rho_s": 1.0
+    },
+    {
+      "depth": 1,
+      "edges": 4,
+      "m": 0.0,
+      "project": "tpch002",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "depth": 1,
+      "edges": 1,
+      "m": 0.0,
+      "project": "twilio001",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 40.099009900990104,
+      "depth": 4,
+      "edges": 50,
+      "exact_coverage": 40.099009900990104,
+      "m": 0.009009009009009009,
+      "project": "workday001",
+      "rho_l": 0.9988629325073933,
+      "rho_s": 0.9979223177570903
+    },
+    {
+      "audit_gap_pp": 0.0,
+      "betweenness_coverage": 40.909090909090914,
+      "depth": 4,
+      "edges": 48,
+      "exact_coverage": 40.909090909090914,
+      "m": 0.009345794392523364,
+      "project": "workday002",
+      "rho_l": 0.9981219571962855,
+      "rho_s": 0.9976573469970489
+    },
+    {
+      "depth": 1,
+      "edges": 2,
+      "m": 0.0,
+      "project": "xero001",
+      "rho_l": null,
+      "rho_s": null
+    },
+    {
+      "audit_gap_pp": 2.142857142857143,
+      "betweenness_coverage": 40.714285714285715,
+      "depth": 6,
+      "edges": 12,
+      "exact_coverage": 42.857142857142854,
+      "m": 0.21052631578947367,
+      "project": "zuora001",
+      "rho_l": 0.8777035201746767,
+      "rho_s": 0.8761234945546973
+    }
+  ],
+  "rank_gap_by_depth": {
+    "0": {
+      "rho_l": {
+        "n": 21,
+        "rho": 0.9481237301287309
+      },
+      "rho_s": {
+        "n": 21,
+        "rho": 0.9481237301287309
+      }
+    },
+    "2": {
+      "rho_l": {
+        "n": 21,
+        "rho": 0.9481237301287309
+      },
+      "rho_s": {
+        "n": 21,
+        "rho": 0.9481237301287309
+      }
+    },
+    "3": {
+      "rho_l": {
+        "n": 10,
+        "rho": 0.9515151515151515
+      },
+      "rho_s": {
+        "n": 10,
+        "rho": 0.9515151515151515
+      }
+    }
+  },
+  "verification": {
+    "max_gap_pp": 4.773869346733668,
+    "mean_gap_pp": 0.7413946223494697,
+    "median_gap_pp": 0.0,
+    "n": 17,
+    "ties": 13
+  },
+  "without_workday": {
+    "rho_l": {
+      "exact_two_sided_p": 0.004563492063492064,
+      "n": 8,
+      "rho": 0.9047619047619048
+    },
+    "rho_s": {
+      "exact_two_sided_p": 0.004563492063492064,
+      "n": 8,
+      "rho": 0.9047619047619048
+    }
+  },
+  "workday_sensitivity": {
+    "workday001": {
+      "rho_l": {
+        "n": 9,
+        "rho": 0.9333333333333332
+      },
+      "rho_s": {
+        "n": 9,
+        "rho": 0.9333333333333332
+      }
+    },
+    "workday002": {
+      "rho_l": {
+        "n": 9,
+        "rho": 0.9333333333333332
+      },
+      "rho_s": {
+        "n": 9,
+        "rho": 0.9333333333333332
+      }
+    }
+  }
+}

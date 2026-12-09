@@ -2,7 +2,7 @@
 
 Reproduction artifact for **Missing Lineage Edges in Analytics DAGs: Severity, Path Redundancy, and Betweenness**, prepared for IEEE ICSC 2027. This repository provides structural lineage analysis, exact severity validation, frozen evidence, and a command that regenerates and checks the reported results. It uses no LLM calls, paid API, or database credentials.
 
-The validated reproduction artifact is published as [artifact-v1.0](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and archived on Zenodo with DOI [10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405). The released commit passed all 43 unit tests and full paper reproduction in GitHub CI. This release makes the research artifact available; it does not imply paper acceptance or a production deployment.
+`artifact-v1.1` adds the camera-ready checks for depth sensitivity, the Workday graphs, and the verification audit with uniform cutoff ties. The baseline remains available as [artifact-v1.0](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and is archived on Zenodo at [10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405).
 
 ## Reproduce the paper
 
@@ -21,7 +21,7 @@ git -C inputs/Spider2 checkout cafb867313aab4e674652054198f383cf4018943
 python scripts/reproduce_paper.py --spider-root inputs/Spider2/spider2-dbt/examples
 ```
 
-The command regenerates six JSON outputs, checks the complete structures against `expected/` (integer and categorical fields exactly, floats within roundoff tolerance), and writes `results/reproduction_report.json`. A full successful run ends in `PASS`. It checks the Spider input revision, rejects modified corpus files, and checks frozen evidence hashes. DW-Bench v1.0.0 is fetched and verified against its recorded SHA256 before loading; gold questions are not regenerated after graph edits.
+The command regenerates seven JSON outputs, checks the complete structures against `expected/` (integer and categorical fields exactly, floats within roundoff tolerance), and writes `results/reproduction_report.json`. A full successful run ends in `PASS`. It checks the Spider input revision, rejects modified corpus files, and checks frozen evidence hashes. DW-Bench v1.0.0 is fetched and verified against its recorded SHA256 before loading; gold questions are not regenerated after graph edits.
 
 For a lighter run that needs only NetworkX, omit the PyTorch installations and add `--skip-dwbench`. That run ends in `PARTIAL_PASS` and explicitly records that DW-Bench was not checked. It is not the full release gate.
 
@@ -34,13 +34,21 @@ For a lighter run that needs only NetworkX, omit the PyTorch installations and a
 | Deeper-project sample | 10 projects, 339 edges; model-only depth at least 3 |
 | DW-Bench pristine parity | 47 TPC-DI and 76 AdventureWorks items, zero differences |
 | DW-Bench exact oracle | 336 + 1,512 = 1,848 single-edge edits; zero mismatches |
-| Multiplicity versus severity-ranking gap | Spearman 0.9515; permutation p < 0.001 |
+| Multiplicity versus severity-ranking gap, depth ≥3 | Spearman 0.9515 across 10 projects (permutation p < 0.001) |
+| Depth ≥2 and all eligible projects with defined ranks | Spearman 0.9481 across the same 21 projects for each analysis |
 | Small-graph exclusion | Spearman 0.9286 |
-| Exclude both Workday graphs | Spearman 0.9048 |
+| Exclude either Workday graph from depth ≥3 | Spearman 0.9333 across 9 projects |
+| Exclude both Workday graphs from depth ≥3 | Spearman 0.9048 across 8 projects (exact permutation p ≈ 0.00456) |
 | Matched nulls | 200 per deeper project; 3 above mean, 0 above 97.5th percentile, 3 below 2.5th percentile |
-| Verification at 10% budget | Exact severity and betweenness tie on 16/17 projects; mean advantage 0.1824 percentage points |
+| Verification at 10% budget with uniform cutoff ties | Expected coverage matches exact ranking in 13/17 projects. Mean exact-severity advantage 0.7414 percentage points, median 0, maximum 4.7739 |
 
 `expected/manuscript_checks.json` records additional manuscript sensitivities. The per-project and per-edge files contain the numbers for Table I and the redundancy scatter plot. `provenance.json` records source commits, scientific workflow runs, upstream revision, package versions, and SHA256 hashes. The corrected layer-preserving null output is the reference, not the superseded null model.
+
+## Camera-ready checks
+
+The standard command also writes `results/camera_ready_checks.json` and verifies it against `expected/camera_ready_checks.json`. This check runs in both the full and Spider-only workflows. It reports the depth sensitivities, per-project rank correlations for severity and lost reachability, the Workday exclusion checks, and the fixed-budget audit. In `rank_gap_by_depth`, the key `0` denotes all eligible projects with defined within-project rank correlations.
+
+For the camera-ready audit, the budget is 10% of a project's edges, rounded up with a minimum of one. Betweenness scores are computed as exact fractions. The remaining slots at the cutoff are filled uniformly without replacement among the tied edges. Expected coverage averages over those cutoff selections. Coverage is the selected share of total severity under equal edge error probabilities. The baseline files `verification_priority.json` and `manuscript_checks.json` preserve the earlier severity-assisted tie rule and its 16-of-17 result.
 
 ## Figure 1 data
 
@@ -52,7 +60,7 @@ NetworkX can print two UserWarnings about graph hashes changing in version 3.5: 
 
 ## Permanent archive
 
-The released `artifact-v1.0` snapshot is archived at [https://doi.org/10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405). This version-specific DOI identifies the exact code and frozen evidence used for the paper. The corresponding [GitHub release](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) provides the same tagged source snapshot. Cite the DOI for reproducibility and use the repository for browsing and subsequent development. Documentation updates on `main` do not change the released snapshot.
+Use the `artifact-v1.1` snapshot to reproduce the camera-ready results, including the expanded depth analysis, Workday sensitivities, and audit with uniform cutoff ties. The baseline `artifact-v1.0` snapshot is preserved in its [GitHub release](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and in the [Zenodo archive](https://doi.org/10.5281/zenodo.23131405). The existing DOI identifies that baseline snapshot.
 
 ## Contents and scope
 
