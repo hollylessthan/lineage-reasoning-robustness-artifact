@@ -8,6 +8,14 @@ The artifact PR has been reviewed and merged. The released commit, `2f1bf7b78693
 
 ## Camera-ready reproduction
 
-The camera-ready branch passed the [full GitHub Actions reproduction](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/actions/runs/48405400624), including DW-Bench and the seven frozen output comparisons. The updated `local-reproduction.json` records a full local run on the same analysis code, including `camera_ready_checks.json`.
+The camera-ready branch passed the [full GitHub Actions reproduction](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/actions/runs/48405400624), including DW-Bench and the seven frozen output comparisons. The historical v1.1 tag retains `local-reproduction.json`, recording its full local run. It is not a validation record for v1.2.
+
+The released commit, `c00046129562a76a362b5916defd4fdea5029e42`, is published as [`artifact-v1.1`](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.1) and archived at [10.5281/zenodo.25024902](https://doi.org/10.5281/zenodo.25024902). Later documentation updates on `main` do not alter that released commit or archive.
 
 `EXPORT_MANIFEST.json` lists SHA-256 hashes for the tracked export files, excluding the manifest itself. Regenerate it after any change to the files included in a release snapshot.
+
+## Numerical tie correction (v1.2 candidate)
+
+The v1.1 Spearman implementation could return values just above or below 1 for identical rank vectors, breaking mathematical ties in the nested ranking-gap analysis. The correction returns exact perfect correlations and bounds residual roundoff. The 21-project association becomes 0.9912727272727273 for both severity and lost-reachability ranking gaps; the ten-project association, reported bootstrap interval, permutation p-value, leave-one-out range, and expected verification coverage remain unchanged. Frozen downstream statistics and their checksums are updated. The existing full reproduction workflow is the release gate for this correction; historical validation runs above refer to earlier snapshots.
+
+The corrected numerical implementation at `56055c7f45564f4c5ccfc9eb507c783e0c4ae05f` passed [full CI run 48455807801](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/actions/runs/48455807801): 45 tests and all seven output comparisons, including DW-Bench. `ci-reproduction.json` records that verified run and uploaded evidence digest; it is a CI-derived record, not a local run. The subsequent release candidate adds an exact two-sided permutation check for the exploratory six-project subset (74/720, p = 0.10277777777777777 for both gaps). Full CI on that candidate remains the release gate.

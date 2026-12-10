@@ -6,6 +6,7 @@ from lineage_robustness.verification_priority import (
     expected_risk,
     make_rows,
     removed_risk_fraction,
+    spearman,
     uniform_error_probabilities,
 )
 
@@ -44,3 +45,23 @@ def test_expected_risk_is_sum():
     ]
     assert expected_risk(rows, set()) == 2.0
 
+
+
+def test_spearman_perfect_rank_ties_are_exact():
+    patterns = ([1, 2, 3], [1, 1, 2, 3, 3], [1, 1, 1, 2, 3],
+                [1, 2, 2, 2, 3, 4])
+    gaps = []
+    for values in patterns:
+        assert spearman(values, [-v for v in values]) == -1.0
+        rho = spearman(values, [10 * v + 7 for v in values])
+        assert rho == 1.0
+        gaps.append(1 - rho)
+    assert gaps == [0.0] * len(patterns)
+    assert spearman([0, 0, 0, 0, 1], gaps + [0.25]) == 1.0
+
+
+def test_spearman_preserves_undefined_and_nonperfect_cases():
+    assert spearman([1, 1, 1], [1, 2, 3]) is None
+    assert spearman([1, 2], [1, 2]) is None
+    assert spearman([1, 2, 3], [1, 2, 3, 4]) is None
+    assert -1.0 < spearman([1, 2, 3, 4], [1, 2, 4, 3]) < 1.0

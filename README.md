@@ -2,6 +2,8 @@
 
 Reproduction artifact for **Missing Lineage Edges in Analytics DAGs: Severity, Path Redundancy, and Betweenness**, prepared for IEEE ICSC 2027. This repository provides structural lineage analysis, exact severity validation, frozen evidence, and a command that regenerates and checks the reported results. It uses no LLM calls, paid API, or database credentials.
 
+The v1.2 correction preserves mathematical ties in nested Spearman correlations; it changes the 21-project association from 0.9481 to 0.9913 without changing the ten-project result or audit coverage. The previous [artifact-v1.1](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.1) remains archived at [10.5281/zenodo.25024902](https://doi.org/10.5281/zenodo.25024902).
+
 `artifact-v1.1` adds the camera-ready checks for depth sensitivity, the Workday graphs, and the verification audit with uniform cutoff ties. The baseline remains available as [artifact-v1.0](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and is archived on Zenodo at [10.5281/zenodo.23131405](https://doi.org/10.5281/zenodo.23131405).
 
 ## Reproduce the paper
@@ -35,7 +37,7 @@ For a lighter run that needs only NetworkX, omit the PyTorch installations and a
 | DW-Bench pristine parity | 47 TPC-DI and 76 AdventureWorks items, zero differences |
 | DW-Bench exact oracle | 336 + 1,512 = 1,848 single-edge edits; zero mismatches |
 | Multiplicity versus severity-ranking gap, depth ≥3 | Spearman 0.9515 across 10 projects (permutation p < 0.001) |
-| Depth ≥2 and all eligible projects with defined ranks | Spearman 0.9481 across the same 21 projects for each analysis |
+| Depth ≥2 and all eligible projects with defined ranks | Spearman 0.9913 across the same 21 projects for each analysis |
 | Small-graph exclusion | Spearman 0.9286 |
 | Exclude either Workday graph from depth ≥3 | Spearman 0.9333 across 9 projects |
 | Exclude both Workday graphs from depth ≥3 | Spearman 0.9048 across 8 projects (exact permutation p ≈ 0.00456) |
@@ -60,7 +62,7 @@ NetworkX can print two UserWarnings about graph hashes changing in version 3.5: 
 
 ## Permanent archive
 
-Use the `artifact-v1.1` snapshot to reproduce the camera-ready results, including the expanded depth analysis, Workday sensitivities, and audit with uniform cutoff ties. The baseline `artifact-v1.0` snapshot is preserved in its [GitHub release](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and in the [Zenodo archive](https://doi.org/10.5281/zenodo.23131405). The existing DOI identifies that baseline snapshot.
+The v1.2 release candidate contains the corrected camera-ready results. The historical [artifact-v1.1](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.1) snapshot is archived at [10.5281/zenodo.25024902](https://doi.org/10.5281/zenodo.25024902) and retains the original numerical tie defect. Use v1.2 for the corrected 21-project result once released. The baseline `artifact-v1.0` snapshot is preserved in its [GitHub release](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and in the [Zenodo archive](https://doi.org/10.5281/zenodo.23131405). The existing DOI identifies that baseline snapshot.
 
 ## Contents and scope
 

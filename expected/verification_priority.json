@@ -7,7 +7,7 @@
   "macro": {
     "eligible_projects": 17,
     "impact_vs_betweenness": {
-      "max_spearman": 1.0000000000000002,
+      "max_spearman": 1.0,
       "median_spearman": 0.9976573469970489,
       "min_spearman": 0.711626726413838,
       "pairwise_budget_deltas": {
@@ -4336,7 +4336,7 @@
     {
       "depth": 2,
       "edges": 5,
-      "impact_betweenness_spearman": 0.9999999999999998,
+      "impact_betweenness_spearman": 1.0,
       "models": 7,
       "project": "intercom001",
       "scenarios": [
@@ -8572,7 +8572,7 @@
     {
       "depth": 2,
       "edges": 5,
-      "impact_betweenness_spearman": 0.9999999999999998,
+      "impact_betweenness_spearman": 1.0,
       "models": 9,
       "project": "maturity001",
       "scenarios": [
@@ -9698,7 +9698,7 @@
     {
       "depth": 3,
       "edges": 5,
-      "impact_betweenness_spearman": 1.0000000000000002,
+      "impact_betweenness_spearman": 1.0,
       "models": 9,
       "project": "recharge002",
       "scenarios": [

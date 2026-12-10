@@ -44,7 +44,14 @@ def _pearson(x: list[float], y: list[float]) -> float | None:
     sy = math.sqrt(sum(v * v for v in dy))
     if sx == 0 or sy == 0:
         return None
-    return sum(a * b for a, b in zip(dx, dy)) / (sx * sy)
+    # Average ranks are exact integers or half-integers. Perfect rank
+    # agreement must remain an exact tie in downstream rank correlations.
+    if dx == dy:
+        return 1.0
+    if all(a == -b for a, b in zip(dx, dy)):
+        return -1.0
+    rho = sum(a * b for a, b in zip(dx, dy)) / (sx * sy)
+    return max(-1.0, min(1.0, rho))
 
 
 def spearman(x: list[float], y: list[float]) -> float | None:
