@@ -11,3 +11,7 @@ The artifact PR has been reviewed and merged. The released commit, `2f1bf7b78693
 The camera-ready branch passed the [full GitHub Actions reproduction](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/actions/runs/48405400624), including DW-Bench and the seven frozen output comparisons. The updated `local-reproduction.json` records a full local run on the same analysis code, including `camera_ready_checks.json`.
 
 `EXPORT_MANIFEST.json` lists SHA-256 hashes for the tracked export files, excluding the manifest itself. Regenerate it after any change to the files included in a release snapshot.
+
+## Numerical tie correction (v1.2 candidate)
+
+The v1.1 Spearman implementation could return values just above or below 1 for identical rank vectors, breaking mathematical ties in the nested ranking-gap analysis. The correction returns exact perfect correlations and bounds residual roundoff. The 21-project association becomes 0.9912727272727273 for both severity and lost-reachability ranking gaps; the ten-project association, reported bootstrap interval, permutation p-value, leave-one-out range, and expected verification coverage remain unchanged. Frozen downstream statistics and their checksums are updated. The existing full reproduction workflow is the release gate for this correction; historical validation runs above refer to earlier snapshots.

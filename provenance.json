@@ -3,13 +3,13 @@
   "dwbench_release": "v1.0.0",
   "dwbench_release_sha256": "94a4057581467745abba3953add69bd6cc4e9e984b05e7894e9f2238ff9674f9",
   "expected_sha256": {
-    "expected/camera_ready_checks.json": "74bea63de8849620d62b01eeeec5266417c6e3a12f84e5e70656f5598794b1d1",
+    "expected/camera_ready_checks.json": "a4c679e05243d0dcc1d519c667e589a96913a80b31a92353f4166d3f6f65f8ad",
     "expected/dwbench_pristine_parity.json": "8d26686a7845b70cf4206778d295ffb7b6310c6224f3ebad481867178a18af9b",
     "expected/manuscript_checks.json": "3f33ac1b7b081dc54f768f159f07fc9f1b16a0c67360b7208a7e45a203865566",
     "expected/paper_spider_summary.json": "cb95af27aa540c4ce59898cd7c8f525383163a624dc4468cbcb317fdb8f116c6",
     "expected/phase0c_exact_severity_oracle.json": "b8a9b16c8dfd4166806fe3bef7784136f3d2d94a93e0332f081b960015822f1f",
-    "expected/predraft_gap_analysis.json": "94b96e62ba8b008f4783ecd2d343bde6b4102db7ef39044296dc2e2d4bb91e77",
-    "expected/verification_priority.json": "519e5a353e5c26f1c86d7e2559ccc1d3d030d03861432ea26ec7ef7039869039"
+    "expected/predraft_gap_analysis.json": "4c50e88f2090621384194cb69098ff5b301755b1a5ad900fa5a7a7db57f08953",
+    "expected/verification_priority.json": "275150bbe30ff6674f9b49875dc34c4dc6faea54a5d74bab8cdae9e5a981ffe5"
   },
   "frozen_sources": {
     "camera_ready_checks": {
@@ -46,5 +46,9 @@
     "torch": "2.14.0+cpu",
     "torch_geometric": "2.8.0.post1"
   },
-  "spider_revision": "cafb867313aab4e674652054198f383cf4018943"
+  "spider_revision": "cafb867313aab4e674652054198f383cf4018943",
+  "numerical_correction": {
+    "baseline_artifact": "artifact-v1.1",
+    "description": "Preserve exact perfect rank correlations and zero ranking-gap ties; corrected 21-project Spearman statistic. Frozen graph, severity, null-model and audit coverage evidence is unchanged."
+  }
 }
