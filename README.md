@@ -62,7 +62,7 @@ NetworkX can print two UserWarnings about graph hashes changing in version 3.5: 
 
 ## Permanent archive
 
-Use the `artifact-v1.1` snapshot to reproduce the camera-ready results, including the expanded depth analysis, Workday sensitivities, and audit with uniform cutoff ties. The baseline `artifact-v1.0` snapshot is preserved in its [GitHub release](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and in the [Zenodo archive](https://doi.org/10.5281/zenodo.23131405). The existing DOI identifies that baseline snapshot.
+The v1.2 release candidate contains the corrected camera-ready results. The historical [artifact-v1.1](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.1) snapshot is archived at [10.5281/zenodo.25024902](https://doi.org/10.5281/zenodo.25024902) and retains the original numerical tie defect. Use v1.2 for the corrected 21-project result once released. The baseline `artifact-v1.0` snapshot is preserved in its [GitHub release](https://github.com/hollylessthan/lineage-reasoning-robustness-artifact/releases/tag/artifact-v1.0) and in the [Zenodo archive](https://doi.org/10.5281/zenodo.23131405). The existing DOI identifies that baseline snapshot.
 
 ## Contents and scope
 

@@ -3,7 +3,7 @@
   "dwbench_release": "v1.0.0",
   "dwbench_release_sha256": "94a4057581467745abba3953add69bd6cc4e9e984b05e7894e9f2238ff9674f9",
   "expected_sha256": {
-    "expected/camera_ready_checks.json": "a4c679e05243d0dcc1d519c667e589a96913a80b31a92353f4166d3f6f65f8ad",
+    "expected/camera_ready_checks.json": "801cb3b139467443c716bf748f346e85c0f36b3ef1cd97d673863fed0b8a9a04",
     "expected/dwbench_pristine_parity.json": "8d26686a7845b70cf4206778d295ffb7b6310c6224f3ebad481867178a18af9b",
     "expected/manuscript_checks.json": "3f33ac1b7b081dc54f768f159f07fc9f1b16a0c67360b7208a7e45a203865566",
     "expected/paper_spider_summary.json": "cb95af27aa540c4ce59898cd7c8f525383163a624dc4468cbcb317fdb8f116c6",

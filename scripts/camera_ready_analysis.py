@@ -155,7 +155,12 @@ def camera_ready_checks(spider_root: Path, summary: dict) -> dict:
             for field in fields
         },
         "multiplicity_above_5pct": {
-            field: summarize([row for row in projects if row["m"] > 0.05], 3, field)
+            field: {
+                **summarize([row for row in projects if row["m"] > 0.05], 3, field),
+                "exact_two_sided_p": exact_permutation_pvalue(
+                    [row for row in projects if row["depth"] >= 3 and row["m"] > 0.05], field
+                ),
+            }
             for field in fields
         },
         "verification": {

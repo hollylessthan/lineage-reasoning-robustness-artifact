@@ -1,10 +1,12 @@
 {
   "multiplicity_above_5pct": {
     "rho_l": {
+      "exact_two_sided_p": 0.10277777777777777,
       "n": 6,
       "rho": 0.7714285714285715
     },
     "rho_s": {
+      "exact_two_sided_p": 0.10277777777777777,
       "n": 6,
       "rho": 0.7714285714285715
     }
